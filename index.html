@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090909">
+<title>The Ultimate JJS Skillbuild Library</title>
+<style>
+:root{--bg:#090909;--panel:#111;--panel2:#171717;--line:#292929;--yellow:#ffd400;--muted:#aaa;--white:#f5f5f5}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--white);font:15px/1.5 Inter,Segoe UI,Arial,sans-serif}
+button,input,textarea{font:inherit}button{cursor:pointer}
+.top{height:72px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 28px;position:sticky;top:0;background:#090909ed;backdrop-filter:blur(12px);z-index:5}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.2px}.mark{width:36px;height:36px;border-radius:10px;background:var(--yellow);color:#090909;display:grid;place-items:center;font-weight:1000;font-size:18px}
+.brand small{display:block;color:var(--muted);font-size:11px;font-weight:500;letter-spacing:1.5px}
+.top-right{color:var(--muted);font-size:12px}
+.shell{display:grid;grid-template-columns:220px minmax(0,1fr);min-height:calc(100vh - 72px)}
+.sidebar{border-right:1px solid var(--line);padding:22px 12px;background:#0c0c0c}
+.side-label{color:#777;font-size:10px;letter-spacing:1.5px;font-weight:800;padding:4px 12px 12px}
+.tabs{display:grid;gap:5px}.tab{border:0;background:transparent;color:#bdbdbd;text-align:left;padding:10px 12px;border-radius:8px;display:flex;align-items:center;gap:11px;font-size:13px}.tab:hover{background:#191919;color:white}.tab.active{background:#292300;color:var(--yellow);font-weight:700}.tab .ico{width:18px;text-align:center;font-size:15px}
+.sidebar-note{margin:28px 9px 0;padding:13px;border:1px solid var(--line);border-radius:10px;color:#888;font-size:11px}
+main{padding:36px clamp(20px,4vw,58px);max-width:1440px;width:100%;margin:0 auto}
+.eyebrow{color:var(--yellow);font-size:11px;letter-spacing:2px;font-weight:800;text-transform:uppercase}
+h1{font-size:clamp(26px,4vw,38px);margin:7px 0 6px;letter-spacing:-1px} .sub{color:var(--muted);margin:0 0 26px;max-width:650px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.search{flex:1;min-width:210px;background:#121212;border:1px solid var(--line);border-radius:9px;color:white;padding:11px 14px;outline:none}.search:focus,input:focus,textarea:focus{border-color:var(--yellow)}
+.btn{border:1px solid #454000;background:var(--yellow);color:#111;font-weight:800;border-radius:8px;padding:10px 15px}.btn.secondary{background:#171717;color:#eee;border-color:var(--line);font-weight:600}.btn:hover{filter:brightness(1.08)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:22px;min-height:250px}
+.panel h2{font-size:17px;margin:0 0 8px}.muted{color:var(--muted)}
+.empty{min-height:190px;display:grid;place-items:center;text-align:center;color:#888}.empty strong{display:block;color:#eee;font-size:15px;margin-bottom:5px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.color-card{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#151515}.swatch{height:75px}.color-info{padding:10px 12px;display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px}
+.form-row{display:flex;gap:9px;flex-wrap:wrap;margin:14px 0}.form-row input,.form-row textarea{background:#0b0b0b;border:1px solid var(--line);border-radius:8px;color:white;padding:10px;min-width:150px;flex:1}
+.template{border:1px solid var(--line);background:#151515;border-radius:9px;padding:13px;margin:9px 0;display:flex;gap:12px;justify-content:space-between;align-items:center}.template p{margin:3px 0 0;color:#aaa;font-size:12px;white-space:pre-wrap;overflow-wrap:anywhere}
+audio{width:100%;margin-top:12px}
+footer{padding:24px 0;color:#666;font-size:11px}
+@media(max-width:760px){.shell{grid-template-columns:1fr}.sidebar{border-right:0;border-bottom:1px solid var(--line);padding:10px}.side-label,.sidebar-note{display:none}.tabs{display:flex;overflow:auto;padding:3px}.tab{white-space:nowrap;padding:9px}.top{padding:0 16px}main{padding:25px 16px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="brand"><div class="mark">J</div><div>THE ULTIMATE JJS<small>SKILLBUILD LIBRARY</small></div></div><div class="top-right">COMMUNITY ASSET HUB</div></header>
+<div class="shell">
+<aside class="sidebar"><div class="side-label">LIBRARY</div><nav class="tabs" id="tabs">
+<button class="tab active" data-tab="Images"><span class="ico">▧</span>Images</button>
+<button class="tab" data-tab="Meshes"><span class="ico">◇</span>Meshes</button>
+<button class="tab" data-tab="Textures"><span class="ico">▦</span>Textures</button>
+<button class="tab" data-tab="Audios"><span class="ico">♫</span>Audios</button>
+<button class="tab" data-tab="Colors"><span class="ico">◉</span>Colors</button>
+<button class="tab" data-tab="Templates"><span class="ico">▤</span>Templates</button>
+<div class="side-label" style="padding-top:22px">TOOLS</div>
+<button class="tab" data-tab="Sound Preview"><span class="ico">▷</span>Sound Preview</button>
+<button class="tab" data-tab="Local Audio"><span class="ico">♫</span>Local Audio</button>
+<button class="tab" data-tab="Layout Editor"><span class="ico">▣</span>Layout Editor</button>
+<button class="tab" data-tab="Settings"><span class="ico">⚙</span>Settings</button>
+</nav><div class="sidebar-note">A growing collection of resources for Jujutsu Shenanigans SkillBuilder creators.</div></aside>
+<main><div class="eyebrow">JJS CREATOR RESOURCE HUB</div><h1 id="heading">Images</h1><p class="sub" id="description">Browse and organize image assets for your SkillBuilder projects.</p>
+<div class="toolbar"><input class="search" id="search" placeholder="Search this section..." aria-label="Search this section"><button class="btn secondary" id="refresh">Clear search</button></div>
+<section class="panel" id="content"></section>
+<footer>THE ULTIMATE JJS SKILLBUILD LIBRARY · Built for creators</footer></main>
+</div>
+<script>
+const descriptions={
+Images:"Browse and organize image assets for your SkillBuilder projects.",Meshes:"Find mesh resources and keep useful asset references together.",Textures:"Organize textures for your custom creations.",Audios:"Collect and search audio references for your movesets.",Colors:"Save useful colors, HEX values and RGB values.",Templates:"Keep reusable text snippets and SkillBuilder notes.", "Sound Preview":"Test an audio asset when a supported preview is available.", "Local Audio":"Play an audio file stored on your own device. The file is not uploaded.", "Layout Editor":"A shared workspace for arranging the library interface.",Settings:"Manage preferences saved in this browser."
+};
+const content=document.getElementById('content'),heading=document.getElementById('heading'),desc=document.getElementById('description'),search=document.getElementById('search');
+let current='Images';let templates=JSON.parse(localStorage.getItem('jjs-templates')||'[]');
+function render(){
+heading.textContent=current;desc.textContent=descriptions[current];search.placeholder='Search '+current.toLowerCase()+'...';
+if(current==='Colors'){content.innerHTML='<h2>Color collection</h2><p class="muted">Quick color references. Click a HEX value to copy it.</p><div class="grid" id="colors"></div>';const colors=[['SkillBuild Yellow','#FFD400'],['Deep Black','#090909'],['Electric Blue','#287BFF'],['Energy Purple','#8B5CF6'],['Impact Red','#F04444'],['Clean White','#F5F5F5']];document.getElementById('colors').innerHTML=colors.map(([n,h])=>'<div class="color-card"><div class="swatch" style="background:'+h+'"></div><div class="color-info"><span>'+n+'</span><button class="btn secondary copy" data-hex="'+h+'">'+h+'</button></div></div>').join('');content.querySelectorAll('.copy').forEach(b=>b.onclick=()=>navigator.clipboard?.writeText(b.dataset.hex));}
+else if(current==='Templates'){content.innerHTML='<h2>My templates</h2><p class="muted">Create snippets and copy them whenever you need.</p><div class="form-row"><input id="tname" placeholder="Template name"><input id="tbody" placeholder="Text or code snippet"><button class="btn" id="add">Add template</button></div><div id="templateList"></div>';const list=document.getElementById('templateList');function draw(){list.innerHTML=templates.length?templates.map((t,i)=>'<div class="template"><div><strong>'+esc(t.name)+'</strong><p>'+esc(t.body)+'</p></div><div style="display:flex;gap:6px"><button class="btn secondary" data-copy="'+i+'">Copy</button><button class="btn secondary" data-delete="'+i+'">Delete</button></div></div>').join(''):'<div class="empty"><div><strong>No templates yet</strong>Add your first reusable snippet above.</div></div>';list.querySelectorAll('[data-copy]').forEach(b=>b.onclick=()=>navigator.clipboard?.writeText(templates[+b.dataset.copy].body));list.querySelectorAll('[data-delete]').forEach(b=>b.onclick=()=>{templates.splice(+b.dataset.delete,1);save();draw()})}document.getElementById('add').onclick=()=>{let n=document.getElementById('tname').value.trim(),v=document.getElementById('tbody').value.trim();if(n&&v){templates.push({name:n,body:v});save();draw();document.getElementById('tname').value='';document.getElementById('tbody').value=''}};draw();}
+else if(current==='Local Audio'){content.innerHTML='<h2>Local audio player</h2><p class="muted">Choose an audio file from your device to preview it here. It stays on your device.</p><input type="file" id="audioFile" accept="audio/*"><audio id="player" controls></audio>' ;document.getElementById('audioFile').onchange=e=>{const f=e.target.files[0];if(f)document.getElementById('player').src=URL.createObjectURL(f)};}
+else if(current==='Sound Preview'){content.innerHTML='<h2>Roblox audio preview</h2><p class="muted">Audio playback depends on Roblox permissions and availability. Not every asset ID can be previewed outside Roblox.</p><div class="form-row"><input placeholder="Roblox Audio ID" disabled><button class="btn secondary" disabled>Preview (coming later)</button></div><div class="empty"><div><strong>Preview tool not connected yet</strong>This section is reserved for a future supported preview integration.</div></div>';}
+else if(current==='Layout Editor'){content.innerHTML='<h2>Shared layout editor</h2><p class="muted">The editor will let you arrange shared interface elements across the library tabs.</p><div class="empty"><div><strong>Layout editor foundation</strong>Drag, resize and save controls will be added in a later update.</div></div>';}
+else if(current==='Settings'){content.innerHTML='<h2>Browser settings</h2><p class="muted">This starter version stores templates and preferences in this browser only. It does not publish your local data to GitHub Pages.</p><button class="btn secondary" id="clearTemplates">Clear my saved templates</button>';document.getElementById('clearTemplates').onclick=()=>{if(confirm('Delete templates saved in this browser?')){templates=[];save();alert('Local templates cleared.')}};}
+else{content.innerHTML='<div class="empty"><div><strong>'+current+' library is ready for content</strong><span>Use this section to collect and organize '+current.toLowerCase()+' assets. Asset cards and filters will be added next.</span></div></div>';}
+}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function save(){localStorage.setItem('jjs-templates',JSON.stringify(templates))}
+document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-tab]');if(!b)return;current=b.dataset.tab;document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===b));render()});
+document.getElementById('refresh').onclick=()=>search.value='';
+search.addEventListener('input',()=>{});
+render();
+</script>
+</body></html>
