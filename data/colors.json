@@ -1,0 +1,50 @@
+[
+  {
+    "name": "SkillBuild Yellow",
+    "hex": "#FFD400",
+    "tags": [
+      "brand",
+      "yellow"
+    ]
+  },
+  {
+    "name": "Deep Black",
+    "hex": "#090909",
+    "tags": [
+      "dark",
+      "background"
+    ]
+  },
+  {
+    "name": "Electric Blue",
+    "hex": "#287BFF",
+    "tags": [
+      "blue",
+      "energy"
+    ]
+  },
+  {
+    "name": "Energy Purple",
+    "hex": "#8B5CF6",
+    "tags": [
+      "purple",
+      "energy"
+    ]
+  },
+  {
+    "name": "Impact Red",
+    "hex": "#F04444",
+    "tags": [
+      "red",
+      "impact"
+    ]
+  },
+  {
+    "name": "Clean White",
+    "hex": "#F5F5F5",
+    "tags": [
+      "white",
+      "neutral"
+    ]
+  }
+]
